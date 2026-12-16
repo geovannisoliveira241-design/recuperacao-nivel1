@@ -1,13 +1,44 @@
-// Passo 3: pegar os elementos pelo id
+// ===== BOTÃO DE CONTATO =====
 const botao = document.getElementById("botao-contato");
 const paragrafo = document.getElementById("contato");
 
-// Passo 4: ao clicar, mostra o e-mail
 botao.addEventListener("click", function () {
-
-  // mostra o e-mail no parágrafo vazio
   paragrafo.textContent = "E-mail: geovanni@email.com";
-
-  // "Agora é com você": o texto do botão muda depois do clique
   botao.textContent = "Contato exibido";
+});
+
+// ===== CALCULADORA DE MÉDIA =====
+const nota1 = document.getElementById("nota1");
+const nota2 = document.getElementById("nota2");
+const btnCalcular = document.getElementById("btnCalcular");
+const resultado = document.getElementById("resultado");
+
+btnCalcular.addEventListener("click", function () {
+
+  // campo vazio? Number("") vira 0, então a gente checa antes
+  if (nota1.value === "" || nota2.value === "") {
+    resultado.textContent = "Digite as duas notas!";
+    resultado.style.color = "red";
+    return;
+  }
+
+  // lê e converte pra número (a atividade pede Number())
+  const n1 = Number(nota1.value);
+  const n2 = Number(nota2.value);
+
+  // calcula a média
+  const media = (n1 + n2) / 2;
+
+  // "Agora é com você": Aprovado ou Reprovado com if/else
+  let situacao;
+  if (media >= 6) {
+    situacao = "Aprovado";
+    resultado.style.color = "green";
+  } else {
+    situacao = "Reprovado";
+    resultado.style.color = "red";
+  }
+
+  // mostra na tela: "Sua média é 7.5 — Aprovado"
+  resultado.textContent = "Sua média é " + media + " — " + situacao;
 });
