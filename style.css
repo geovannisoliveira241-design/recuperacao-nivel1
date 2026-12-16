@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+header {
+  background-color: #7b9ce8;   /* azul do Figma */
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo { margin: 0; font-size: 20px; color: #fff; }
+header nav a { color: #fff; margin: 0 15px; }
+header nav a:hover { color: #8b5cf6; }   /* roxo no hover */
+
+.btn-contato {
+  background-color: #8b5cf6;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-contato:hover { background-color: #6d28d9; }
+
+/* classe .card: borda + padding + bordas arredondadas */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+/* classe nova só da seção Meus objetivos */
+.objetivos {
+  background-color: #ede9fe;   /* fundo diferente */
+  text-align: center;          /* texto centralizado */
+}
+
+/* inputs/botão da calculadora */
+#calculadora input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+#calculadora button {
+  background-color: #7b9ce8;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
